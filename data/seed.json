@@ -1,0 +1,42 @@
+{
+  "users": [
+    { "id": 1, "username": "admin", "password": "admin123", "role": "admin" },
+    { "id": 2, "username": "cajero", "password": "cajero123", "role": "cajero" }
+  ],
+  "categories": [
+    { "id": 1, "name": "Bebidas" },
+    { "id": 2, "name": "Comida" },
+    { "id": 3, "name": "Lácteos" },
+    { "id": 4, "name": "Limpieza" }
+  ],
+  "products": [
+    { "id": 1, "name": "Coca Cola 500ml", "price": 2.50, "stock": 120, "categoryId": 1, "barcode": "7791234567890", "visibleWeb": true, "imageUrl": "" },
+    { "id": 2, "name": "Agua Mineral 1L", "price": 1.50, "stock": 200, "categoryId": 1, "barcode": "7791234567891", "visibleWeb": true, "imageUrl": "" },
+    { "id": 3, "name": "Sandwich de Miga", "price": 4.00, "stock": 30, "categoryId": 2, "barcode": "7791234567892", "visibleWeb": true, "imageUrl": "" },
+    { "id": 4, "name": "Leche Entera 1L", "price": 3.20, "stock": 80, "categoryId": 3, "barcode": "7791234567893", "visibleWeb": false, "imageUrl": "" },
+    { "id": 5, "name": "Detergente 500ml", "price": 5.80, "stock": 45, "categoryId": 4, "barcode": "7791234567894", "visibleWeb": true, "imageUrl": "" }
+  ],
+  "customers": [
+    { "id": 1, "name": "Juan Pérez", "phone": "1122334455", "address": "Calle Falsa 123", "currentAccountBalance": 0 },
+    { "id": 2, "name": "María Gómez", "phone": "1155667788", "address": "Av. Siempre Viva 456", "currentAccountBalance": 25.50 }
+  ],
+  "cash_sessions": [
+    { "id": 1, "openDate": "2026-04-28T08:00:00.000Z", "closeDate": null, "initialAmount": 100, "finalAmount": null, "userId": 2, "status": "open" }
+  ],
+  "sales": [
+    { "id": 1, "date": "2026-04-28T10:15:00.000Z", "total": 7.00, "discount": 0, "payments": [{ "method": "efectivo", "amount": 7.00 }], "customerId": 1, "userId": 2, "cashSessionId": 1 }
+  ],
+  "sale_items": [
+    { "id": 1, "saleId": 1, "productId": 1, "quantity": 2, "unitPrice": 2.50, "subtotal": 5.00 },
+    { "id": 2, "saleId": 1, "productId": 2, "quantity": 1, "unitPrice": 1.50, "subtotal": 1.50 }
+  ],
+  "cash_movements": [
+    { "id": 1, "cashSessionId": 1, "type": "income", "amount": 7.00, "description": "Venta #1", "date": "2026-04-28T10:15:00.000Z" }
+  ],
+  "settings": [
+    { "key": "businessName", "value": "Mi Negocio Premium" },
+    { "key": "currency", "value": { "code": "USD", "symbol": "$" } },
+    { "key": "taxRate", "value": 21 },
+    { "key": "ticketFooter", "value": "Gracias por comprar con nosotros" }
+  ]
+}
